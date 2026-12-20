@@ -1,0 +1,7 @@
+id=systrace
+name=SysTrace 系统活动审计
+version=v3.70
+versionCode=75
+author=zbwhdzz
+description=开机自启的全系统活动审计：活动起停/进程生死/权限授予/AppOps(含相机/麦克风/定位启用)/闹钟与Job唤醒/前台服务/亮屏熄屏解锁/设置写入/窗口/SELinux拒绝/内核消息，统一成 10 列时间线；EVT/FRM 自动补 uid 与进程名，merge 增量按天分桶，live 截断前先归档。壳层只读采集 + LSPosed Hook 补调用方；无 post-fs-data、无 system.prop、无 sepolicy，不碰内核镜像，安全模式可救。外部存储直读镜像：/sdcard/Download/SysTrace/systrace-live.log。
+

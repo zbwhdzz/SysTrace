@@ -1,0 +1,15 @@
+# build outputs
+/hook/build/
+/dist/
+*.apk.idsig
+
+# signing material must never be committed
+*.jks
+*.keystore
+keystore.properties
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+*.iml

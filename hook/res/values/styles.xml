@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SysTraceTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">#F2F6FC</item>
+        <item name="android:statusBarColor">#F2F6FC</item>
+        <item name="android:navigationBarColor">#F2F6FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="SysAnim">
+        <item name="android:windowEnterAnimation">@anim/sys_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/sys_dialog_out</item>
+    </style>
+
+    <style name="SysAlertLight" parent="@android:style/Theme.DeviceDefault.Light.Dialog">
+        <item name="android:windowBackground">@drawable/sys_dialog_light</item>
+        <item name="android:windowAnimationStyle">@style/SysAnim</item>
+        <item name="android:colorAccent">#0B57D0</item>
+    </style>
+    <style name="SysAlertDark" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@drawable/sys_dialog_dark</item>
+        <item name="android:windowAnimationStyle">@style/SysAnim</item>
+        <item name="android:colorAccent">#A8C7FA</item>
+    </style>
+
+    <style name="SysTraceLight" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">#F2F6FC</item>
+        <item name="android:statusBarColor">#F2F6FC</item>
+        <item name="android:navigationBarColor">#F2F6FC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:alertDialogTheme">@style/SysAlertLight</item>
+        <item name="android:dialogTheme">@style/SysAlertLight</item>
+        <item name="android:colorAccent">#0B57D0</item>
+    </style>
+    <style name="SysTraceDark" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#0B1118</item>
+        <item name="android:statusBarColor">#0B1118</item>
+        <item name="android:navigationBarColor">#0B1118</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:alertDialogTheme">@style/SysAlertDark</item>
+        <item name="android:dialogTheme">@style/SysAlertDark</item>
+        <item name="android:colorAccent">#A8C7FA</item>
+    </style>
+</resources>
